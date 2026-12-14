@@ -9,7 +9,7 @@ ACCOUNT_ID = "152125350281"
 BUCKET = "publichealth-project-data-lake-152125350281-us-east-2-an"
 ATHENA_DATABASE = "communicable_db_curated"
 ATHENA_WORKGROUP = "primary"
-ATHENA_OUTPUT = f"s3://{BUCKET}/cdess/athena-results/"
+ATHENA_OUTPUT = f"s3://{BUCKET}/cdess/athena-results/cdess/communicable/"
 
 QUICKSIGHT_DATASET_ID = "a8d49070-e59e-4262-ae8d-8a2011976db6"
 
